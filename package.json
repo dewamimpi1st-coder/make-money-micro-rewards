@@ -1,0 +1,1 @@
+{"description":"One honest text: the $0.00006 micro-reward trick that actually made money on make.fun, in five copyable steps.","license":"MIT","name":"make-money-micro-rewards","private":true,"scripts":{"start":"node --experimental-strip-types main.ts"},"type":"module","version":"1.0.0"}
